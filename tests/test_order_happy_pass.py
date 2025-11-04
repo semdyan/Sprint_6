@@ -15,7 +15,7 @@ class TestOrderHappyPass:
         main_page = MainPage(driver)
         order_page = OrderPage(driver)
 
-        driver.get(PageUrls.main_page_url)
+        main_page.go_to_url(PageUrls.MAIN_PAGE_URL)
         main_page.close_cookie_consent()
 
         with allure.step('Проверка happy pass оформления заказа'):
